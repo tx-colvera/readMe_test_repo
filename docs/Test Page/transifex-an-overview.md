@@ -1,5 +1,5 @@
 ---
-title: '# Transifex: An Overview'
+title: 'Transifex: An Overview'
 deprecated: false
 hidden: false
 metadata:
