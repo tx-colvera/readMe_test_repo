@@ -1,5 +1,5 @@
 ---
-title: Bienvenido a la prueba de Amazon-SP-API-Transifex
+title: Bienvenido a la prueba de Amazon-SP-API-Transifex Prueba
 hidden: false
 ---
 > 📘
