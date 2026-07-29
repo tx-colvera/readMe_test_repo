@@ -4,4 +4,4 @@ filters:
     file_format: GITHUBMARKDOWN
     source_files_expression: docs/<dir>/<file>.md
     source_language: en
-    translation_files_expression: 'Translations/<dir>/<file>_<lang>.md'
+    translation_files_expression: 'docs/<dir>/<file>_<lang>.md'
