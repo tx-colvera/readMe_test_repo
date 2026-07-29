@@ -1,0 +1,10 @@
+- get_resource-translations
+- patch_resource-translations
+- get_resource-translations-resource-translation-id
+- patch_resource-translations-resource-translation-id
+- post_resource-translations-async-downloads
+- >-
+  get_resource-translations-async-downloads-resource-translations-async-download-id
+- post_resource-translations-async-fillups
+- post_resource-translations-async-uploads
+- get_resource-translations-async-uploads-resource-translations-async-upload-id

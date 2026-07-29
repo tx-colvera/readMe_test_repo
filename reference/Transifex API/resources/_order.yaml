@@ -1,0 +1,7 @@
+- post_resource-async-merges
+- get_resource-async-merges-resource-async-merge-id
+- get_resources
+- post_resources
+- delete_resources-resource-id
+- get_resources-resource-id
+- patch_resources-resource-id

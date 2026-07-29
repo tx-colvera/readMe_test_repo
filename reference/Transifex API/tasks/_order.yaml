@@ -1,0 +1,9 @@
+- get_tasks
+- post_tasks
+- delete_tasks-task-id
+- get_tasks-task-id
+- patch_tasks-task-id
+- get_tasks-task-id-languages
+- get_tasks-task-id-languages-language-id-assignees
+- get_tasks-task-id-languages-language-id-relationships-assignees
+- patch_tasks-task-id-languages-language-id-relationships-assignees

@@ -1,0 +1,13 @@
+- post_organization-activity-reports-async-downloads
+- >-
+  get_organization-activity-reports-async-downloads-organization-activity-reports-async-download-id
+- post_project-activity-reports-async-downloads
+- >-
+  get_project-activity-reports-async-downloads-project-activity-reports-async-download-id
+- get_project-localization-activity
+- post_resource-activity-reports-async-downloads
+- >-
+  get_resource-activity-reports-async-downloads-resource-activity-reports-async-download-id
+- post_team-activity-reports-async-downloads
+- >-
+  get_team-activity-reports-async-downloads-team-activity-reports-async-download-id

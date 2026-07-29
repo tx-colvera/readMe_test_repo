@@ -1,0 +1,5 @@
+- get_project-webhooks
+- post_project-webhooks
+- delete_project-webhooks-webhook-id
+- get_project-webhooks-webhook-id
+- patch_project-webhooks-webhook-id

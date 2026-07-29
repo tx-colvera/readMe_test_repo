@@ -1,0 +1,17 @@
+- get_projects
+- post_projects
+- delete_projects-project-id
+- get_projects-project-id
+- patch_projects-project-id
+- get_projects-project-id-languages
+- get_projects-project-id-maintainers
+- delete_projects-project-id-relationships-languages
+- get_projects-project-id-relationships-languages
+- patch_projects-project-id-relationships-languages
+- post_projects-project-id-relationships-languages
+- delete_projects-project-id-relationships-maintainers
+- get_projects-project-id-relationships-maintainers
+- patch_projects-project-id-relationships-maintainers
+- post_projects-project-id-relationships-maintainers
+- get_projects-project-id-relationships-team
+- patch_projects-project-id-relationships-team

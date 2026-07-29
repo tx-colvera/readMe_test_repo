@@ -1,0 +1,10 @@
+- get_teams
+- post_teams
+- delete_teams-team-id
+- get_teams-team-id
+- patch_teams-team-id
+- get_teams-team-id-managers
+- delete_teams-team-id-relationships-managers
+- get_teams-team-id-relationships-managers
+- patch_teams-team-id-relationships-managers
+- post_teams-team-id-relationships-managers

@@ -1,0 +1,12 @@
+- delete_resource-strings
+- get_resource-strings
+- patch_resource-strings
+- post_resource-strings
+- delete_resource-strings-resource-string-id
+- get_resource-strings-resource-string-id
+- patch_resource-strings-resource-string-id
+- post_resource-strings-async-downloads
+- get_resource-strings-async-downloads-resource-strings-async-download-id
+- post_resource-strings-async-uploads
+- get_resource-strings-async-uploads-resource-strings-async-upload-id
+- get_resource-strings-revisions

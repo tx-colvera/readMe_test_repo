@@ -1,0 +1,5 @@
+- get_resource-string-comments
+- post_resource-string-comments
+- delete_resource-string-comments-comment-id
+- get_resource-string-comments-comment-id
+- patch_resource-string-comments-comment-id

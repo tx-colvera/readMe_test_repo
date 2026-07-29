@@ -1,0 +1,5 @@
+- get_team-memberships
+- post_team-memberships
+- delete_team-memberships-team-membership-id
+- get_team-memberships-team-membership-id
+- patch_team-memberships-team-membership-id

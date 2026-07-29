@@ -1,0 +1,9 @@
+- get_context-screenshot-maps
+- post_context-screenshot-maps
+- delete_context-screenshot-maps-context-screenshot-map-id
+- get_context-screenshot-maps-context-screenshot-map-id
+- get_context-screenshots
+- delete_context-screenshots-context-screenshot-id
+- get_context-screenshots-context-screenshot-id
+- patch_context-screenshots-context-screenshot-id
+- post_context-screenshots-project-id
